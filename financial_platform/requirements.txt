@@ -1,0 +1,9 @@
+beanie
+motor
+pydantic
+pytest
+pytest-asyncio
+testcontainers
+pyspark
+pymongo
+mongo_spark_connector
